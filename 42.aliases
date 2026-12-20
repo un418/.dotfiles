@@ -46,7 +46,6 @@ alias vgq='valgrind --leak-check=full --show-leak-kinds=all --track-origins=yes 
 
 # Python
 
-alias python3='python3.10'
 alias py='python3.10'
 alias pyi='python3.10 -i'
 
